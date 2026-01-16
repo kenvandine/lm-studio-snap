@@ -55,6 +55,15 @@ apps:
     environment:
       HOME: $SNAP_USER_COMMON
       TMPDIR: $XDG_RUNTIME_DIR
+  lms:
+    extensions: [gnome]
+    command: resources/app/.webpack/lms
+    plugs:
+      - home
+      - network
+    environment:
+      HOME: $SNAP_USER_COMMON
+      TMPDIR: $XDG_RUNTIME_DIR
 
 plugs:
   shmem:
